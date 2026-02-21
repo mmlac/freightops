@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.conda/
+.micromamba/
+.env
+freightops.db
+.DS_Store

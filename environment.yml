@@ -1,0 +1,18 @@
+name: freightops
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - uvicorn
+  - fastapi
+  - pydantic>=2.6
+  - pydantic-settings>=2.2
+  - sqlmodel>=0.0.16
+  - python-multipart
+  # Optional but handy for local dev/tests
+  - httpx
+  - pytest
+  - ruff
+  #- pip:
+      # If you later add any pip-only deps, list them here.
