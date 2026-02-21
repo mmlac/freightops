@@ -14,6 +14,8 @@ micromamba activate freightops
 > If your micromamba install does not auto-activate, ensure your shell is initialized:
 > `micromamba shell init -s zsh -p ~/micromamba` (adjust shell/path), then restart the shell.
 
+Expects an ollama server to run with the model specified in settings.py
+
 ## Run
 
 ## Optional: install as an editable package
